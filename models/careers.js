@@ -1,12 +1,13 @@
 const mongoose = require('mongoose');
 
-
-const  careersSchema = new mongoose.Schema({
-    Title : String,
-    Description : String,
-    Domain: String,
-    Required_Skills:[{type : mongoose.Schema.ObjectId , ref:"skills"}],
-    Education_Path : String,
-    Expected_Salary : String
+const careerSchema = new mongoose.Schema({
+  career_id: { type: mongoose.Schema.Types.ObjectId, auto: true },
+  title: String,
+  description: String,
+  domain: String,
+  required_skills: [{ type: String }],
+  education_path: String,
+  expected_salary: Number
 });
-module.exports = mongoose.model("careers" , careersSchema);
+
+module.exports = mongoose.model("careers" , careerSchema);
