@@ -6,6 +6,7 @@ const feedbackSchema = new mongoose.Schema({
   category: String,
   message: String,
   status: String,
+  rating: Number,
   submitted_at: { type: Date, default: Date.now }
 });
 
